@@ -9,3 +9,10 @@
 -e KAFKA_ADVERTISED_LISTENERS=PLAINTEXT://<PRIVATE_IP>:9092 \
 -e KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR=1 \
 confluentinc/cp-kafka`
+
+
+#run kafka command
+
+node admin.js
+node producer.js
+node consumer.js <group>
